@@ -1,0 +1,34 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+#MISE description="Check Vale output against the expected snapshots"
+#MISE alias="test-snapshots"
+
+fail=0
+for file in testdata/pass/*.md testdata/fail/*.md; do
+  snap="${file%.md}.expected.txt"
+  if [[ ! -f "$snap" ]]; then
+    echo "FAIL: missing snapshot $snap"
+    fail=1
+    continue
+  fi
+
+  actual=$(vale --config=testdata/.vale.ini --no-wrap "$file" 2>&1 | sed 's/\x1b\[[0-9;]*m//g' || true)
+  expected=$(cat "$snap")
+
+  if [[ "$actual" != "$expected" ]]; then
+    echo "FAIL: $file output differs from snapshot"
+    echo "Expected:"
+    cat "$snap"
+    echo "Actual:"
+    echo "$actual"
+    echo ""
+    fail=1
+  fi
+done
+
+if (( fail == 1 )); then
+  exit 1
+fi
+
+echo "PASS: all snapshots match"

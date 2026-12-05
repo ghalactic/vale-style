@@ -116,11 +116,16 @@ This is amazing!
 
 ## Contribute
 
-To run the test suite:
+This repository uses [mise]. Check the available tasks with:
+
+[mise]: https://mise.jdx.dev
 
 ```sh
-make test
+mise tasks
 ```
+
+Run `mise run lint` to fix formatting and the README install URL, then run
+`mise run pre-commit` before you commit.
 
 <!-- vale Ghalactic.Passive = NO -->
 

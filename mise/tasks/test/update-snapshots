@@ -1,0 +1,11 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+#MISE description="Update the Vale output snapshots"
+#MISE alias="update-snapshots"
+
+for file in testdata/pass/*.md testdata/fail/*.md; do
+  snap="${file%.md}.expected.txt"
+  vale --config=testdata/.vale.ini --no-wrap "$file" 2>&1 | sed 's/\x1b\[[0-9;]*m//g' > "$snap" || true
+  echo "Updated $snap"
+done

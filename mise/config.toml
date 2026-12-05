@@ -1,0 +1,38 @@
+min_version = "2026.2.8"
+
+[tools]
+vale = "3.29.0"
+"github:oxc-project/oxc" = { version = "0.81.0", matching = "oxfmt", rename_exe = "oxfmt", version_prefix = "oxfmt_v" }
+
+[tasks.default]
+description = "Run the test suite"
+run = [{ task = "test" }]
+
+[tasks.test]
+description = "Run all tests"
+alias = "t"
+run = [{ task = "test:snapshots" }, { task = "test:self" }]
+
+[tasks.lint]
+description = "Update the README install URL and format files"
+alias = "l"
+run = [
+  { task = "lint:bump-version" },
+  { task = "lint:oxfmt", args = ["--write"] },
+]
+
+[tasks."lint:check"]
+description = "Check formatting and the README install URL without changing files"
+run = [
+  { task = "lint:bump-version", args = ["--check"] },
+  { task = "lint:oxfmt", args = ["--check"] },
+]
+
+[tasks.pre-commit]
+description = "Run all pre-commit checks"
+alias = ["pc", "precommit"]
+run = [{ task = "lint:check" }, { task = "test" }]
+
+[tasks.ci]
+description = "Run all continuous integration checks"
+run = [{ task = "lint:check" }, { task = "test" }]

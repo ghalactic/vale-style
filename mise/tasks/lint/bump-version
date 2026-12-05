@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+#MISE description="Update the README install URL from the latest changelog version"
+#MISE alias="bump-version"
+
+bash scripts/bump-version.sh "$@"

@@ -15,9 +15,8 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v7
 
-      - name: Install Vale
-        run: |
-          curl -sfL https://github.com/vale-cli/vale/releases/download/v3.14.1/vale_3.14.1_Linux_64-bit.tar.gz | tar xz -C /usr/local/bin vale
+      - name: Set up mise
+        uses: jdx/mise-action@v5
 
-      - name: Test
-        run: make test
+      - name: CI
+        run: mise run ci
