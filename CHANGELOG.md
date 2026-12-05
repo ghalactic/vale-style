@@ -12,6 +12,11 @@ This project documents all notable changes in this file. The format is based on
 
 - Added the `GhalacticDeslop` style for catching signs of sloppy prose
 
+### Fixed
+
+- Stopped `Ghalactic.Passive` from matching substrings, such as "is ready" and
+  "software given"
+
 ## [v0.1.3] - 2026-05-04
 
 [v0.1.3]: https://github.com/ghalactic/vale-style/releases/v0.1.3
