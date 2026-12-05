@@ -1,0 +1,8 @@
+extends: existence
+message: "State the point directly instead of the '%s' contrast."
+link: https://developers.google.com/style/tone
+level: error
+nonword: true
+tokens:
+  - "(?i)\\bit'?s not\\b[^.!?\\n]{0,60},\\s*it'?s\\b"
+  - "(?i)\\bthe answer isn't\\b[^.!?\\n]{0,60},\\s*it'?s\\b"

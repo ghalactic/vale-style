@@ -1,0 +1,18 @@
+extends: substitution
+message: "Use '%s' instead of '%s'."
+link: https://developers.google.com/style/word-list
+level: error
+ignorecase: true
+action:
+  name: replace
+swap:
+  at this point in time: now
+  due to the fact that: because
+  has the ability to: can
+  in order to: to
+  in the event that: if
+  is able to: can
+  make a decision: decide
+  prior to: before
+  provide assistance: help
+  subsequent to: after

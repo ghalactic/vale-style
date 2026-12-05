@@ -1,0 +1,8 @@
+extends: existence
+message: "Don't use 'let's' in instructions. Address the reader as 'you'."
+link: https://developers.google.com/style/tone
+level: error
+ignorecase: true
+nonword: true
+tokens:
+  - "let's"

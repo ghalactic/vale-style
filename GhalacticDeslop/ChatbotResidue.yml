@@ -1,0 +1,21 @@
+extends: existence
+message: "Remove the chatbot residue '%s'. The text should stand on its own."
+link: https://developers.google.com/style/tone
+level: error
+ignorecase: true
+tokens:
+  - i hope this helps
+  - hope this helps
+  - let me know if
+  - great question
+  - excellent question
+  - you're absolutely right
+  - would you like me to
+  - want me to
+  - should i continue
+  - as an ai language model
+  - as of my last knowledge update
+  - up to my last training update
+  - based on available information
+  - i cannot browse
+  - i don't have access to

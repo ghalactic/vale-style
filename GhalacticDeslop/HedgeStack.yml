@@ -1,0 +1,10 @@
+extends: existence
+message: "Remove the stacked hedge '%s'. State the claim once."
+link: https://developers.google.com/style/tone
+level: error
+nonword: true
+tokens:
+  - "(?i)\\b(?:could|might|may)\\s+(?:potentially|possibly|arguably)\\b"
+  - "(?i)\\b(?:potentially|possibly)\\s+(?:could|might|may)\\b"
+  - "(?i)\\bit (?:could|might|may) be argued that\\b"
+  - "(?i)\\bone (?:could|might|may) argue that\\b"

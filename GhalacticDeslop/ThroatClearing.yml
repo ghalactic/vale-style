@@ -1,0 +1,20 @@
+extends: existence
+message: "Cut the run-up '%s' and state the point."
+link: https://developers.google.com/style/tone
+level: error
+ignorecase: true
+tokens:
+  - heads up
+  - here's the thing
+  - here's what you need to know
+  - here's why
+  - in an era where
+  - in a world where
+  - in the ever-evolving landscape
+  - in today's fast-paced world
+  - let me be clear
+  - let me walk you through
+  - quick note
+  - the truth is
+  - the uncomfortable truth
+  - without further ado

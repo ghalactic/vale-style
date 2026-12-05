@@ -1,0 +1,7 @@
+extends: existence
+message: "Cut the trailing '-ing' phrase '%s' or state the fact it adds."
+link: https://developers.google.com/style/tone
+level: error
+nonword: true
+tokens:
+  - "(?i),\\s+(?:encapsulating|epitomizing|symbolizing)\\b"

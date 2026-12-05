@@ -1,0 +1,26 @@
+extends: existence
+message: Replace the inflated vocabulary '%s' with the specific thing you mean.
+link: https://developers.google.com/style/jargon
+level: error
+ignorecase: true
+tokens:
+  - bolster
+  - crucial
+  - delve
+  - garner
+  - interplay
+  - intricate
+  - meticulous
+  - meticulously
+  - seamless
+  - seamlessly
+  - showcase
+  - showcased
+  - showcases
+  - showcasing
+  - tapestry
+  - underscore
+  - underscored
+  - underscores
+  - underscoring
+  - vibrant

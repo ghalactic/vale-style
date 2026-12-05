@@ -1,0 +1,20 @@
+extends: existence
+message: "Replace the sales language '%s' with a plain description."
+link: https://developers.google.com/style/jargon
+level: error
+ignorecase: true
+tokens:
+  - best-in-class
+  - breathtaking
+  - cutting-edge
+  - game-changer
+  - groundbreaking
+  - in the heart of
+  - must-visit
+  - natural beauty
+  - nestled in
+  - revolutionary
+  - rich cultural heritage
+  - state-of-the-art
+  - unparalleled
+  - world-class

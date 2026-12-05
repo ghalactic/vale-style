@@ -1,0 +1,9 @@
+extends: existence
+message: "Replace the vague instruction '%s' with a specific action."
+link: https://developers.google.com/style/inclusive-documentation#use-precise-objective-language
+level: error
+ignorecase: true
+tokens:
+  - carefully
+  - properly
+  - thoroughly

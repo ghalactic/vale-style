@@ -1,0 +1,43 @@
+
+ testdata/fail/deslop.md
+ 3:1    error  Remove the chatbot residue 'Great question'. The text should stand on its own.                      GhalacticDeslop.ChatbotResidue     
+ 3:7    error  Don't use exclamation marks in documentation.                                                       Ghalactic.Exclamation              
+ 3:17   error  Remove the chatbot residue 'I hope this helps'. The text should stand on its own.                   GhalacticDeslop.ChatbotResidue     
+ 3:36   error  Don't use 'let's' in instructions. Address the reader as 'you'.                                     GhalacticDeslop.Lets               
+ 5:1    error  Cut the run-up 'In today's fast-paced world' and state the point.                                   GhalacticDeslop.ThroatClearing     
+ 5:30   error  Cut the run-up 'here's the thing' and state the point.                                              GhalacticDeslop.ThroatClearing     
+ 5:52   error  Don't give software human qualities ('data tells us'). Name what it does.                           GhalacticDeslop.FalseAgency        
+ 5:63   error  Use second person ('you') instead of first person ('us').                                           Ghalactic.WeOur                    
+ 5:69   error  Replace the inflated vocabulary 'delve' with the specific thing you mean.                           GhalacticDeslop.InflatedVocabulary 
+ 6:1    error  Replace the inflated vocabulary 'crucial' with the specific thing you mean.                         GhalacticDeslop.InflatedVocabulary 
+ 8:1    error  State the point directly instead of the 'It's not about speed, it's' contrast.                      GhalacticDeslop.BinaryContrast     
+ 10:14  error  Replace the inflated vocabulary 'showcases' with the specific thing you mean.                       GhalacticDeslop.InflatedVocabulary 
+ 10:26  error  Replace the inflated vocabulary 'seamless' with the specific thing you mean.                        GhalacticDeslop.InflatedVocabulary 
+ 10:47  error  Drop the inflated significance 'plays a pivotal role' and keep the fact.                            GhalacticDeslop.InflatedClaims     
+ 11:15  error  Drop the inflated significance 'a testament to' and keep the fact.                                  GhalacticDeslop.InflatedClaims     
+ 11:41  error  Replace the inflated vocabulary 'meticulous' with the specific thing you mean.                      GhalacticDeslop.InflatedVocabulary 
+ 11:65  error  Drop the inflated significance 'leaves an indelible mark' and keep the fact.                        GhalacticDeslop.InflatedClaims     
+ 12:7   error  Drop the inflated significance 'Exciting times ahead' and keep the fact.                            GhalacticDeslop.InflatedClaims     
+ 14:16  error  Prefer active voice over passive voice in 'is nestled'.                                             Ghalactic.Passive                  
+ 14:19  error  Replace the sales language 'nestled in' with a plain description.                                   GhalacticDeslop.SalesLanguage      
+ 14:63  error  Replace the sales language 'breathtaking' with a plain description.                                 GhalacticDeslop.SalesLanguage      
+ 15:1   error  Replace the sales language 'world-class' with a plain description.                                  GhalacticDeslop.SalesLanguage      
+ 17:1   error  Don't use 'let's' in instructions. Address the reader as 'you'.                                     GhalacticDeslop.Lets               
+ 17:7   error  Replace the business jargon 'circle back' with plain language.                                      GhalacticDeslop.BusinessJargon     
+ 17:25  error  Replace the business jargon 'deep dive' with plain language.                                        GhalacticDeslop.BusinessJargon     
+ 17:42  error  Replace the business jargon 'low-hanging fruit' with plain language.                                GhalacticDeslop.BusinessJargon     
+ 19:1   error  Use the contraction 'it's' instead of 'It is'.                                                      Ghalactic.Contractions             
+ 19:1   error  Delete the filler phrase 'It is important to note that' and state the point.                        GhalacticDeslop.FillerPhrases      
+ 19:39  error  Replace the vague instruction 'carefully' with a specific action.                                   GhalacticDeslop.VagueInstruction   
+ 19:78  error  Remove the stacked hedge 'could potentially'. State the claim once.                                 GhalacticDeslop.HedgeStack         
+ 22:26  error  Cut the trailing '-ing' phrase ', symbolizing' or state the fact it adds.                           GhalacticDeslop.IngTail            
+ 22:42  error  Replace the inflated vocabulary 'vibrant' with the specific thing you mean.                         GhalacticDeslop.InflatedVocabulary 
+ 24:5   error  Don't give software human qualities ('server sees'). Name what it does.                             GhalacticDeslop.FalseAgency        
+ 24:39  error  Don't give software human qualities ('application knows'). Name what it does.                       GhalacticDeslop.FalseAgency        
+ 26:3   error  The bold label restates the line: '**Performance:** Performance'. Cut the label or add new detail.  GhalacticDeslop.BoldLabel          
+ 28:1   error  Remove the decorative emoji '🚀'.                                                                   GhalacticDeslop.DecorativeEmoji    
+ 30:1   error  Cut the empty closer 'In conclusion' and end on the last concrete fact.                             GhalacticDeslop.EmptyClosers       
+ 30:16  error  Use 'to' instead of 'in order to'.                                                                  GhalacticDeslop.Wordiness          
+ 30:42  error  Use 'decide' instead of 'make a decision'.                                                          GhalacticDeslop.Wordiness          
+
+✖ 39 errors, 0 warnings and 0 suggestions in 1 file.

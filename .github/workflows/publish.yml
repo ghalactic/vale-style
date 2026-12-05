@@ -18,7 +18,12 @@ jobs:
 
       - name: Archive styles
         run: |
-          zip -r Ghalactic.zip Ghalactic/
+          mkdir -p package/Ghalactic/styles
+          cp -R Ghalactic GhalacticDeslop package/Ghalactic/styles/
+          printf 'StylesPath = styles\n' > package/Ghalactic/.vale.ini
+          cd package
+          zip -r ../Ghalactic.zip Ghalactic/
+          test "$(unzip -Z1 ../Ghalactic.zip | cut -d/ -f1 | sort -u)" = "Ghalactic"
 
       - name: Create release
         uses: ghalactic/github-release-from-tag@v6

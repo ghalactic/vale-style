@@ -1,0 +1,8 @@
+extends: existence
+message: "The bold label restates the line: '%s'. Cut the label or add new detail."
+link: https://developers.google.com/style/lists
+level: error
+nonword: true
+scope: raw
+raw:
+  - "(?i)\\*\\*([A-Za-z][A-Za-z ]{1,30}):\\*\\*\\s+\\1\\b"

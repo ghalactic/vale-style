@@ -1,0 +1,18 @@
+extends: existence
+message: "Replace the business jargon '%s' with plain language."
+link: https://developers.google.com/style/jargon
+level: error
+ignorecase: true
+tokens:
+  - circle back
+  - deep dive
+  - double down
+  - ideate
+  - lean into
+  - learnings
+  - low-hanging fruit
+  - move the needle
+  - north star
+  - on the same page
+  - take a step back
+  - touch base

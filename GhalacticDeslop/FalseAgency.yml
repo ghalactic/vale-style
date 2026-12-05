@@ -1,0 +1,8 @@
+extends: existence
+message: "Don't give software human qualities ('%s'). Name what it does."
+link: https://developers.google.com/style/anthropomorphism
+level: error
+nonword: true
+tokens:
+  - "(?i)\\b(?:server|service|system|app|application|tool|code|data|algorithm|model|API|database|compiler|runtime|library|program|software|computer|platform)\\s+(?:sees|thinks|wants|believes|knows|likes|prefers|refuses|feels)\\b"
+  - "(?i)\\b(?:data|results|numbers|metrics)\\s+tells?\\s+us\\b"

@@ -1,0 +1,12 @@
+extends: existence
+message: "Cut the empty closer '%s' and end on the last concrete fact."
+link: https://developers.google.com/style/tone
+level: error
+ignorecase: true
+tokens:
+  - all in all
+  - at the end of the day
+  - in conclusion
+  - last but not least
+  - the bottom line is
+  - when all is said and done

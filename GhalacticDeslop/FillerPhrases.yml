@@ -1,0 +1,12 @@
+extends: existence
+message: "Delete the filler phrase '%s' and state the point."
+link: https://developers.google.com/style/tone
+level: error
+ignorecase: true
+tokens:
+  - as a matter of fact
+  - for all intents and purposes
+  - it is important to note that
+  - it is worth noting that
+  - it should be noted that
+  - needless to say

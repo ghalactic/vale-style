@@ -1,6 +1,6 @@
-# Ghalactic Vale style
+# Ghalactic Vale styles
 
-A [Vale] style that enforces the [Galactic] style, which builds on the [Google
+A [Vale] package that provides the [Galactic] style, which builds on the [Google
 developer documentation style guide].
 
 [vale]: https://vale.sh
@@ -10,13 +10,13 @@ developer documentation style guide].
 
 ## Installation
 
-Add the Ghalactic style to your `.vale.ini` configuration:
+Add the package to your `.vale.ini` configuration:
 
 ```ini
-Packages = https://github.com/ghalactic/vale-style/releases/download/v0.1.3/Ghalactic.zip
+Packages = https://github.com/ghalactic/vale-style/releases/download/v0.2.0/Ghalactic.zip
 
 [*]
-BasedOnStyles = Ghalactic
+BasedOnStyles = Ghalactic, GhalacticDeslop
 ```
 
 Then run:
@@ -25,9 +25,9 @@ Then run:
 vale sync
 ```
 
-This downloads and installs the Ghalactic style.
+## `Ghalactic` style
 
-## Rules reference
+### Rules reference
 
 <!-- vale Ghalactic.Abbreviations = NO -->
 <!-- vale Ghalactic.Ampersand = NO -->
@@ -81,25 +81,71 @@ This downloads and installs the Ghalactic style.
 <!-- vale Ghalactic.Will = YES -->
 <!-- vale Ghalactic.Would = YES -->
 
+<!-- vale Ghalactic.HeadingSentenceCase = NO -->
+
+## `GhalacticDeslop` style
+
+<!-- vale Ghalactic.HeadingSentenceCase = YES -->
+
+`GhalacticDeslop` is a companion style that flags common signs of sloppy prose.
+The rule set draws on [Humanizer], [Unslop], and [Stop Slop].
+
+[humanizer]: https://github.com/blader/humanizer
+[unslop]:
+  https://github.com/cursor/plugins/blob/main/pstack/skills/unslop/SKILL.md
+[stop slop]: https://github.com/hardikpandya/stop-slop
+
+### Rules reference
+
+<!-- vale GhalacticDeslop.BinaryContrast = NO -->
+<!-- vale GhalacticDeslop.BusinessJargon = NO -->
+<!-- vale GhalacticDeslop.InflatedVocabulary = NO -->
+<!-- vale GhalacticDeslop.Lets = NO -->
+
+| Rule               | Scope        | Description                                       |
+| ------------------ | ------------ | ------------------------------------------------- |
+| BinaryContrast     | existence    | Flags "It's not X, it's Y" contrasts              |
+| BoldLabel          | existence    | Flags a bold label that restates its line         |
+| BusinessJargon     | existence    | Flags business metaphors (circle back, deep dive) |
+| ChatbotResidue     | existence    | Flags chatbot wrappers and knowledge disclaimers  |
+| DecorativeEmoji    | existence    | Flags decorative emoji                            |
+| EmptyClosers       | existence    | Flags empty closing phrases                       |
+| FalseAgency        | existence    | Flags human verbs applied to software             |
+| FillerPhrases      | existence    | Flags deletable filler phrases                    |
+| HedgeStack         | existence    | Flags stacked hedges                              |
+| InflatedClaims     | existence    | Flags inflated significance                       |
+| InflatedVocabulary | existence    | Flags inflated vocabulary (delve, showcase)       |
+| IngTail            | existence    | Flags trailing -ing phrases                       |
+| Lets               | existence    | Flags "let's" in instructions                     |
+| SalesLanguage      | existence    | Flags marketing language                          |
+| ThroatClearing     | existence    | Flags staged openers                              |
+| VagueInstruction   | existence    | Flags vague instruction words                     |
+| Wordiness          | substitution | Replaces wordy phrases                            |
+
+<!-- vale GhalacticDeslop.BinaryContrast = YES -->
+<!-- vale GhalacticDeslop.BusinessJargon = YES -->
+<!-- vale GhalacticDeslop.InflatedVocabulary = YES -->
+<!-- vale GhalacticDeslop.Lets = YES -->
+
 ## Configuration
 
-### Enable the style
+### Enable the styles
 
-Enable Ghalactic for all files in your `.vale.ini`:
+Enable the styles you want for all files in your `.vale.ini`:
 
 ```ini
 [*]
-BasedOnStyles = Ghalactic
+BasedOnStyles = Ghalactic, GhalacticDeslop
 ```
 
-Or enable it for specific file types:
+Or enable them for specific file types:
 
 ```ini
 [*.md]
-BasedOnStyles = Ghalactic
+BasedOnStyles = Ghalactic, GhalacticDeslop
 
 [*.rst]
-BasedOnStyles = Ghalactic
+BasedOnStyles = Ghalactic, GhalacticDeslop
 ```
 
 ### Inline suppression

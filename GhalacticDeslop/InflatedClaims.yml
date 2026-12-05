@@ -1,0 +1,19 @@
+extends: existence
+message: "Drop the inflated significance '%s' and keep the fact."
+link: https://developers.google.com/style/tone
+level: error
+ignorecase: true
+tokens:
+  - a step in the right direction
+  - a testament to
+  - continues to thrive
+  - enduring legacy
+  - exciting times ahead
+  - lasting legacy
+  - leaves an indelible mark
+  - marks a pivotal moment
+  - plays a pivotal role
+  - reflects a broader
+  - setting the stage for
+  - stands as a testament
+  - the future looks bright
