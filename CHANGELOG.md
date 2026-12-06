@@ -6,6 +6,13 @@ This project documents all notable changes in this file. The format is based on
 [keep a changelog]: https://keepachangelog.com/
 [semantic versioning]: https://semver.org/
 
+## Unreleased
+
+### Fixed
+
+- Stopped `Ghalactic.DateFormat` from matching inside ISO dates, such as
+  "2024-12-25"
+
 ## [v0.2.0] - 2026-12-05
 
 [v0.2.0]: https://github.com/ghalactic/vale-style/releases/v0.2.0

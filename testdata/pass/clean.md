@@ -20,6 +20,8 @@ sudo apt-get install myapp
 
 The installer downloads the package and configures the default settings.
 
+The current release of the package shipped on 2024-12-25.
+
 ## Configure the application
 
 After installation, update the configuration file:

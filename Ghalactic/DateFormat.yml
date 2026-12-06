@@ -4,6 +4,6 @@ link: https://developers.google.com/style/dates-times
 level: error
 nonword: true
 tokens:
-  - '\d{1,2}/\d{1,2}/\d{2,4}'
-  - '\d{1,2}-\d{1,2}-\d{2,4}'
-  - '\d{1,2}\.\d{1,2}\.\d{2,4}'
+  - '\b\d{1,2}/\d{1,2}/\d{2,4}\b'
+  - '\b\d{1,2}-\d{1,2}-\d{2,4}\b'
+  - '\b\d{1,2}\.\d{1,2}\.\d{2,4}\b'
