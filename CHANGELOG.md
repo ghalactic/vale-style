@@ -8,6 +8,11 @@ This project documents all notable changes in this file. The format is based on
 
 ## Unreleased
 
+### Added
+
+- Added `Ghalactic.USSpelling` for replacing British and variant spellings with
+  the preferred US spelling
+
 ### Fixed
 
 - Stopped `Ghalactic.DateFormat` from matching inside ISO dates, such as
