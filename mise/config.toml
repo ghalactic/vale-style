@@ -1,7 +1,7 @@
 min_version = "2026.2.8"
 
 [tools]
-vale = "3.29.0"
+vale = "3.30.0"
 "github:oxc-project/oxc" = { version = "0.81.0", matching = "oxfmt", rename_exe = "oxfmt", version_prefix = "oxfmt_v" }
 
 [tasks.default]
