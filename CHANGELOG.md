@@ -17,6 +17,8 @@ This project documents all notable changes in this file. The format is based on
 
 - Stopped `Ghalactic.DateFormat` from matching inside ISO dates, such as
   "2024-12-25"
+- Stopped `Ghalactic.Contractions` from replacing "must not" with "mustn't",
+  which is uncommon in US English
 
 ## [v0.2.0] - 2026-12-05
 

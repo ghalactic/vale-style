@@ -15,13 +15,12 @@
  15:34  error  Use the contraction 'couldn't' instead of 'could not'.              Ghalactic.Contractions           
  17:6   error  Use the contraction 'haven't' instead of 'have not'.                Ghalactic.Contractions           
  17:35  error  Use the contraction 'shouldn't' instead of 'should not'.            Ghalactic.Contractions           
- 19:10  error  Use the contraction 'mustn't' instead of 'must not'.                Ghalactic.Contractions           
- 23:5   error  Use the contraction 'weren't' instead of 'were not'.                Ghalactic.Contractions           
- 27:1   error  Use the contraction 'they're' instead of 'They are'.                Ghalactic.Contractions           
- 27:41  error  Use the contraction 'that's' instead of 'that is'.                  Ghalactic.Contractions           
- 27:46  error  Prefer active voice over passive voice in 'is the expected'.        Ghalactic.Passive                
- 31:4   error  Use the contraction 'won't' instead of 'will not'.                  Ghalactic.Contractions           
- 35:1   error  Use the contraction 'you're' instead of 'You are'.                  Ghalactic.Contractions           
- 35:20  error  Use the contraction 'you're' instead of 'you are'.                  Ghalactic.Contractions           
+ 21:5   error  Use the contraction 'weren't' instead of 'were not'.                Ghalactic.Contractions           
+ 25:1   error  Use the contraction 'they're' instead of 'They are'.                Ghalactic.Contractions           
+ 25:41  error  Use the contraction 'that's' instead of 'that is'.                  Ghalactic.Contractions           
+ 25:46  error  Prefer active voice over passive voice in 'is the expected'.        Ghalactic.Passive                
+ 29:4   error  Use the contraction 'won't' instead of 'will not'.                  Ghalactic.Contractions           
+ 33:1   error  Use the contraction 'you're' instead of 'You are'.                  Ghalactic.Contractions           
+ 33:20  error  Use the contraction 'you're' instead of 'you are'.                  Ghalactic.Contractions           
 
-✖ 23 errors, 0 warnings and 0 suggestions in 1 file.
+✖ 22 errors, 0 warnings and 0 suggestions in 1 file.

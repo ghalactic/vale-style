@@ -16,8 +16,6 @@ If the test was not passing, you could not merge the change.
 
 They have not finished yet, so it should not deploy.
 
-The task must not run before the migration.
-
 <!-- vale Ghalactic.Passive = NO -->
 
 You were not warned about the breaking change.
