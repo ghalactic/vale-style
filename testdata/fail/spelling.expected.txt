@@ -1,0 +1,9 @@
+
+ testdata/fail/spelling.md
+ 3:10  error  Use the US spelling 'canceled' instead of 'cancelled'.   Ghalactic.USSpelling 
+ 3:44  error  Use the US spelling 'color' instead of 'colour'.         Ghalactic.USSpelling 
+ 5:10  error  Use the US spelling 'traveled' instead of 'travelled'.   Ghalactic.USSpelling 
+ 5:42  error  Use the US spelling 'organized' instead of 'organised'.  Ghalactic.USSpelling 
+ 7:13  error  Use the US spelling 'adapter' instead of 'adaptor'.      Ghalactic.USSpelling 
+
+✖ 5 errors, 0 warnings and 0 suggestions in 1 file.

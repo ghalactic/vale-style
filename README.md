@@ -66,6 +66,7 @@ vale sync
 | SentenceLength        | occurrence     | Flags sentences over 40 words                 |
 | Simply                | existence      | Flags minimizing words (simply, easily, just) |
 | Slang                 | existence      | Flags internet slang                          |
+| USSpelling            | substitution   | Suggests preferred US spellings               |
 | WeOur                 | existence      | Flags first-person pronouns (we/our/us)       |
 | Will                  | existence      | Flags future tense                            |
 | WordList              | substitution   | Google word list substitutions                |

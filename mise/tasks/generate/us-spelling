@@ -1,0 +1,14 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+#MISE description="Regenerate Ghalactic/USSpelling.yml from the English Speller Database"
+#MISE alias="generate-us-spelling"
+
+# The en-wl/wordlist commit to read the database from.
+commit=c107d90a2a36be118306be8107e4f62a5132d7ad
+
+data=$(mktemp)
+trap 'rm -f "$data"' EXIT
+
+curl -fsSL "https://raw.githubusercontent.com/en-wl/wordlist/${commit}/data/scowl-pre.txt" -o "$data"
+python3 scripts/generate-us-spelling.py "$data" > Ghalactic/USSpelling.yml
