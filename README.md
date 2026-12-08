@@ -13,7 +13,7 @@ developer documentation style guide].
 Add the package to your `.vale.ini` configuration:
 
 ```ini
-Packages = https://github.com/ghalactic/vale-style/releases/download/v0.2.0/Ghalactic.zip
+Packages = https://github.com/ghalactic/vale-style/releases/download/v0.3.0/Ghalactic.zip
 
 [*]
 BasedOnStyles = Ghalactic, GhalacticDeslop
