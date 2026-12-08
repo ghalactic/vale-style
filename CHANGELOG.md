@@ -19,6 +19,8 @@ This project documents all notable changes in this file. The format is based on
   "2024-12-25"
 - Stopped `Ghalactic.Contractions` from replacing "must not" with "mustn't",
   which is uncommon in US English
+- Stopped `Ghalactic.Passive` from matching when an article directly follows the
+  form of "be", such as "is the expected result"
 
 ## [v0.2.0] - 2026-12-05
 

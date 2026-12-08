@@ -20,6 +20,9 @@ sudo apt-get install myapp
 
 The installer downloads the package and configures the default settings.
 
+The default port is the registered port for the service, and the log file is
+a rotated file in `/var/log/myapp`.
+
 The current release of the package shipped on 2024-12-25.
 
 ## Configure the application
