@@ -60,7 +60,7 @@ vale sync
 | OxfordComma           | existence      | Flags missing serial comma                    |
 | Passive               | existence      | Flags passive voice                           |
 | Please                | existence      | Flags "please" in instructions                |
-| ReadingLevel          | metric         | Enforces eighth-grade reading level           |
+| ReadingLevel          | metric         | Enforces twelfth-grade reading level          |
 | Repetition            | repetition     | Flags repeated words in nearby sentences      |
 | Seasons               | existence      | Flags seasonal time references                |
 | SentenceLength        | occurrence     | Flags sentences over 40 words                 |

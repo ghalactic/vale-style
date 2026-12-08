@@ -13,6 +13,11 @@ This project documents all notable changes in this file. The format is based on
 - Added `Ghalactic.USSpelling` for replacing British and variant spellings with
   the preferred US spelling
 
+### Changed
+
+- Relaxed `Ghalactic.ReadingLevel` from an eighth-grade target to a
+  twelfth-grade target, which technical documentation can reasonably meet
+
 ### Fixed
 
 - Stopped `Ghalactic.DateFormat` from matching inside ISO dates, such as
