@@ -6,6 +6,6 @@ set -euo pipefail
 
 for file in testdata/pass/*.md testdata/fail/*.md; do
   snap="${file%.md}.expected.txt"
-  vale --config=testdata/.vale.ini --no-wrap "$file" 2>&1 | sed 's/\x1b\[[0-9;]*m//g' > "$snap" || true
+  vale --config=testdata/.vale.ini --no-global --no-wrap "$file" 2>&1 | sed 's/\x1b\[[0-9;]*m//g' > "$snap" || true
   echo "Updated $snap"
 done

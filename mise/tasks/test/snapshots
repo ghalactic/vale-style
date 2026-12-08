@@ -13,7 +13,7 @@ for file in testdata/pass/*.md testdata/fail/*.md; do
     continue
   fi
 
-  actual=$(vale --config=testdata/.vale.ini --no-wrap "$file" 2>&1 | sed 's/\x1b\[[0-9;]*m//g' || true)
+  actual=$(vale --config=testdata/.vale.ini --no-global --no-wrap "$file" 2>&1 | sed 's/\x1b\[[0-9;]*m//g' || true)
   expected=$(cat "$snap")
 
   if [[ "$actual" != "$expected" ]]; then

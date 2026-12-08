@@ -4,4 +4,4 @@ set -euo pipefail
 #MISE description="Lint the project's documentation with Vale"
 #MISE alias="test-self"
 
-vale --config=.vale.ini README.md CHANGELOG.md
+vale --config=.vale.ini --no-global README.md CHANGELOG.md
