@@ -31,6 +31,8 @@ After installation, update the configuration file:
 1. Set the `log_level` field to `info`, `warn`, or `error`.
 1. Save the file and restart the service.
 
+The service must not run as the root user.
+
 ## Verify the installation
 
 To verify that the application runs correctly, use the following command:
