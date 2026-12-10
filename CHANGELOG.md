@@ -6,6 +6,26 @@ This project documents all notable changes in this file. The format is based on
 [keep a changelog]: https://keepachangelog.com/
 [semantic versioning]: https://semver.org/
 
+## [v0.3.1] - 2026-12-10
+
+[v0.3.1]: https://github.com/ghalactic/vale-style/releases/v0.3.1
+
+### Fixed
+
+- Stopped `Ghalactic.Contractions` from matching a phrase at the end of a clause
+- Added a comma when `Ghalactic.Abbreviations` expands `i.e.`, so the result is
+  "that is," and doesn't trip `Ghalactic.Contractions`
+- Narrowed `Ghalactic.WordList` so `` `touch the` `` becomes `` `tap the` `` and
+  `` `hover over` `` becomes `` `hold the pointer over` ``, leaving CSS states
+  and token names alone
+- Stopped `Ghalactic.OxfordComma` from flagging a comma before a pronoun-led
+  clause
+- Changed `Ghalactic.HeadingGerund` to flag only gerunds that are followed by an
+  object
+- Narrowed `Ghalactic.Directional` to document and interface position phrases
+- Stopped `Ghalactic.Passive` from flagging state adjectives such as "hidden",
+  "disabled", and "required"
+
 ## [v0.3.0] - 2026-12-08
 
 [v0.3.0]: https://github.com/ghalactic/vale-style/releases/v0.3.0
