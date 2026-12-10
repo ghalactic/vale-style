@@ -4,4 +4,4 @@ link: https://developers.google.com/style/commas
 level: error
 nonword: true
 raw:
-  - '(?:[^\s,]+,\s[^\s,]+)\s(?:and|or)\s'
+  - '(?<!\w)(?!(?:it|this|that|these|those|them|us|you),\s)(?:[^\s,]+,\s[^\s,]+)\s(?:and|or)\s'
