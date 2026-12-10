@@ -31,3 +31,9 @@ It will not work without the correct credentials.
 <!-- vale Ghalactic.Will = YES -->
 
 You are welcome if you are able to attend the session.
+
+It is 20px tall.
+
+You do not need any margin.
+
+It cannot derive the value.

@@ -4,7 +4,6 @@
  3:53   error  Replace the vague instruction 'thoroughly' with a specific action.  GhalacticDeslop.VagueInstruction 
  5:5    error  Use the contraction 'don't' instead of 'do not'.                    Ghalactic.Contractions           
  5:45   error  Use the contraction 'it's' instead of 'it is'.                      Ghalactic.Contractions           
- 5:48   error  Prefer active voice over passive voice in 'is not required'.        Ghalactic.Passive                
  7:12   error  Avoid hypothetical 'would' — use present tense instead.             Ghalactic.Would                  
  9:12   error  Prefer active voice over passive voice in 'is generated'.           Ghalactic.Passive                
  11:1   error  Use the contraction 'you're' instead of 'You are'.                  Ghalactic.Contractions           
@@ -21,5 +20,8 @@
  29:4   error  Use the contraction 'won't' instead of 'will not'.                  Ghalactic.Contractions           
  33:1   error  Use the contraction 'you're' instead of 'You are'.                  Ghalactic.Contractions           
  33:20  error  Use the contraction 'you're' instead of 'you are'.                  Ghalactic.Contractions           
+ 35:1   error  Use the contraction 'it's' instead of 'It is'.                      Ghalactic.Contractions           
+ 37:5   error  Use the contraction 'don't' instead of 'do not'.                    Ghalactic.Contractions           
+ 39:4   error  Use the contraction 'can't' instead of 'cannot'.                    Ghalactic.Contractions           
 
-✖ 21 errors, 0 warnings and 0 suggestions in 1 file.
+✖ 23 errors, 0 warnings and 0 suggestions in 1 file.
