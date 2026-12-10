@@ -6,21 +6,21 @@ ignorecase: true
 action:
   name: replace
 swap:
-  are not: aren't
-  cannot: can't
-  could not: couldn't
-  did not: didn't
-  do not: don't
-  does not: doesn't
-  has not: hasn't
-  have not: haven't
-  is not: isn't
-  it is: it's
-  should not: shouldn't
-  that is: that's
-  they are: they're
-  was not: wasn't
-  were not: weren't
-  will not: won't
-  would not: wouldn't
-  you are: you're
+  '\bare not\b(?=\s+\w)': aren't
+  '\bcannot\b(?=\s+\w)': can't
+  '\bcould not\b(?=\s+\w)': couldn't
+  '\bdid not\b(?=\s+\w)': didn't
+  '\bdo not\b(?=\s+\w)': don't
+  '\bdoes not\b(?=\s+\w)': doesn't
+  '\bhas not\b(?=\s+\w)': hasn't
+  '\bhave not\b(?=\s+\w)': haven't
+  '\bis not\b(?=\s+\w)': isn't
+  '\bit is\b(?=\s+\w)': it's
+  '\bshould not\b(?=\s+\w)': shouldn't
+  '\bthat is\b(?!\s*,)(?=\s+\w)': that's
+  '\bthey are\b(?=\s+\w)': they're
+  '\bwas not\b(?=\s+\w)': wasn't
+  '\bwere not\b(?=\s+\w)': weren't
+  '\bwill not\b(?=\s+\w)': won't
+  '\bwould not\b(?=\s+\w)': wouldn't
+  '\byou are\b(?=\s+\w)': you're
