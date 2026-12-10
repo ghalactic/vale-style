@@ -8,5 +8,5 @@ action:
   name: replace
 swap:
   'e\.g\.': for example
-  'i\.e\.': that is
+  'i\.e\.': that is,
   'viz\.': namely
