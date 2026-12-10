@@ -5,7 +5,7 @@ level: error
 scope: heading
 nonword: true
 raw:
-  - '^\w+ing\b'
+  - '^\w+ing\b(?=\s+\w)'
 exceptions:
   - Billing
   - Pricing
