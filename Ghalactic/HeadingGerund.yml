@@ -16,6 +16,7 @@ exceptions:
   - Caching
   - Clustering
   - Messaging
+  - Routing
   - Profiling
   - Debugging
   - Threading
