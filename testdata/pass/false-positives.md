@@ -13,6 +13,12 @@ Comments explain why the code is the way it is.
 
 Use a configuration file, that is, a checked-in file.
 
+Leave the files as they are.
+
+I don't know what it is.
+
+Use a short name, that is, one word.
+
 ## Word list
 
 Modules resolve even when they touch a published package's source.
@@ -32,6 +38,12 @@ A disabled button is dimmed and doesn't respond to hover or clicks.
 
 If you've already built it, screenshots or a short recording may be enough.
 
+If it fails, retry and log the error.
+
+When it completes, run and check the output.
+
+In 2024, Go and Rust were popular.
+
 ## Gerund headings
 
 ### Loading, empty, and error states
@@ -39,6 +51,14 @@ If you've already built it, screenshots or a short recording may be enough.
 ### Loading
 
 ### Contributing
+
+### Testing
+
+### Versioning
+
+### Licensing
+
+### Packaging
 
 ### Styling
 
@@ -76,3 +96,15 @@ The box is checked.
 The tree is expanded.
 
 The field is required.
+
+The function is now an exported struct type.
+
+The semantics are unchanged.
+
+The value is unused.
+
+The type is unsupported.
+
+The field is undefined.
+
+The name is unexported.

@@ -20,8 +20,11 @@
  29:4   error  Use the contraction 'won't' instead of 'will not'.                  Ghalactic.Contractions           
  33:1   error  Use the contraction 'you're' instead of 'You are'.                  Ghalactic.Contractions           
  33:20  error  Use the contraction 'you're' instead of 'you are'.                  Ghalactic.Contractions           
- 35:1   error  Use the contraction 'it's' instead of 'It is'.                      Ghalactic.Contractions           
- 37:5   error  Use the contraction 'don't' instead of 'do not'.                    Ghalactic.Contractions           
- 39:4   error  Use the contraction 'can't' instead of 'cannot'.                    Ghalactic.Contractions           
+ 35:10  error  Prefer active voice over passive voice in 'is now written'.         Ghalactic.Passive                
+ 37:10  error  Prefer active voice over passive voice in 'was also sent'.          Ghalactic.Passive                
+ 39:12  error  Prefer active voice over passive voice in 'was recently approved'.  Ghalactic.Passive                
+ 41:1   error  Use the contraction 'it's' instead of 'It is'.                      Ghalactic.Contractions           
+ 43:5   error  Use the contraction 'don't' instead of 'do not'.                    Ghalactic.Contractions           
+ 45:4   error  Use the contraction 'can't' instead of 'cannot'.                    Ghalactic.Contractions           
 
-✖ 23 errors, 0 warnings and 0 suggestions in 1 file.
+✖ 26 errors, 0 warnings and 0 suggestions in 1 file.

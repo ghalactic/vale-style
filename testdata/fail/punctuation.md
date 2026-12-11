@@ -9,3 +9,7 @@ Wait for the process to complete…
 The “recommended” approach is to use straight quotes everywhere.
 
 Configure the client & server before deploying.
+
+For Linux, macOS and Windows, install the package.
+
+It supports `foo`, `bar` and `baz`.

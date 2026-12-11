@@ -32,6 +32,12 @@ It will not work without the correct credentials.
 
 You are welcome if you are able to attend the session.
 
+The file is now written by the tool.
+
+The data was also sent to the server.
+
+The change was recently approved.
+
 It is 20px tall.
 
 You do not need any margin.
