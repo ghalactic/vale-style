@@ -1,5 +1,5 @@
 extends: existence
-message: "Use a serial (Oxford) comma before '%s'."
+message: "Use a serial (Oxford) comma before 'and' or 'or'."
 link: https://developers.google.com/style/commas
 level: error
 nonword: true
