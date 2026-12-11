@@ -36,8 +36,9 @@
  24:39  error  Don't give software human qualities ('application knows'). Name what it does.                       GhalacticDeslop.FalseAgency        
  26:3   error  The bold label restates the line: '**Performance:** Performance'. Cut the label or add new detail.  GhalacticDeslop.BoldLabel          
  28:1   error  Remove the decorative emoji '🚀'.                                                                   GhalacticDeslop.DecorativeEmoji    
- 30:1   error  Cut the empty closer 'In conclusion' and end on the last concrete fact.                             GhalacticDeslop.EmptyClosers       
- 30:16  error  Use 'to' instead of 'in order to'.                                                                  GhalacticDeslop.Wordiness          
- 30:42  error  Use 'decide' instead of 'make a decision'.                                                          GhalacticDeslop.Wordiness          
+ 30:1   error  Remove the decorative emoji '✅'.                                                                   GhalacticDeslop.DecorativeEmoji    
+ 32:1   error  Cut the empty closer 'In conclusion' and end on the last concrete fact.                             GhalacticDeslop.EmptyClosers       
+ 32:16  error  Use 'to' instead of 'in order to'.                                                                  GhalacticDeslop.Wordiness          
+ 32:42  error  Use 'decide' instead of 'make a decision'.                                                          GhalacticDeslop.Wordiness          
 
-✖ 39 errors, 0 warnings and 0 suggestions in 1 file.
+✖ 40 errors, 0 warnings and 0 suggestions in 1 file.

@@ -27,3 +27,8 @@ Use the `underscore` character to separate words in the file name.
 The service uses robust error handling and retries failed requests.
 
 The API is available in the primary region.
+
+| Feature | Supported |
+| ------- | :-------: |
+| Retries |     ✓     |
+| Caching |     ✗     |

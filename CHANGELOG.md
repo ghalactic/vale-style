@@ -12,6 +12,8 @@ This project documents all notable changes in this file. The format is based on
 
 - Stopped `Ghalactic.HeadingGerund` from matching headings that start with
   "Routing", which is a noun in technical writing, like "Messaging"
+- Stopped `GhalacticDeslop.DecorativeEmoji` from matching typographic symbols
+  that aren't emoji, such as "✓" and "★"
 
 ## [v0.3.1] - 2026-12-10
 

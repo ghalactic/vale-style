@@ -27,4 +27,6 @@ The server sees a new device, and the application knows the user's name.
 
 🚀 Launch starts now.
 
+✅ The build passed.
+
 In conclusion, in order to move forward, make a decision.
