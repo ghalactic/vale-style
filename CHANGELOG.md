@@ -6,10 +6,19 @@ This project documents all notable changes in this file. The format is based on
 [keep a changelog]: https://keepachangelog.com/
 [semantic versioning]: https://semver.org/
 
-## Unreleased
+## [v0.3.2] - 2026-12-11
+
+[v0.3.2]: https://github.com/ghalactic/vale-style/releases/v0.3.2
 
 ### Fixed
 
+- Stopped `Ghalactic.Passive` from treating an article after an adverb as the
+  start of a passive phrase
+- Stopped `Ghalactic.Passive` from flagging state adjectives that start with
+  "un", such as "unchanged" and "unused"
+- Stopped `Ghalactic.OxfordComma` from flagging a conditional clause or a date
+  as a list
+- Stopped `Ghalactic.OxfordComma` from printing masked code spans in its message
 - Stopped `Ghalactic.HeadingGerund` from matching headings that start with
   "Routing", which is a noun in technical writing, like "Messaging"
 - Stopped `GhalacticDeslop.DecorativeEmoji` from matching typographic symbols
